@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en"> </html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toggle Color Card</title>
+  <link rel="stylesheet" href="index.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <section class="main-section">
+
+    <div class="content">
+      <div class="card-header">
+        <h1 class="title">Toggle Color Card</h1>
+      </div>
+      <div class="card-body">
+        <p class="description">Click below to toggle color</p>
+        <button class="btn">Click Me <span class="arrow">➜</span></button>
+      </div>
+       </div>
+    </section>
+
+    <script>
+const card = document.querySelector('.content');
+const btn = document.querySelector('.btn');
+btn.addEventListener('click', () => {
+  card.classList.toggle('change-color');
+  btn.classList.toggle('change-color');
+});
+</script>
+
+  </body>
+</html>

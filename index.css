@@ -1,0 +1,96 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #f9f9f9;
+  font-family: "Montserrat";
+}
+.main-section {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.content {
+  background-color: rgb(145, 183, 214);
+  border-radius: 1.5rem;
+  overflow: hidden;
+  width: 20rem;
+  min-height: 15rem;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.content:hover {
+  transform: scale(1.02);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+.card-header {
+  background: rgba(0, 0, 0, 0.2);
+  padding: 0.7rem;
+}
+.title {
+  font-size: 1.2rem;
+  color: white;
+  font-weight: 600;
+}
+.card-body {
+  padding: 2rem;
+}
+
+.btn {
+  padding: 0.5rem 2.5rem;
+  font-size: 0.875rem;
+  background-color: white;
+  color: cadetblue;
+  border: none;
+  border-radius: 0.75rem;
+  cursor: pointer;
+  font-family: "Montserrat";
+  transition: all 0.3s ease;
+}
+.btn.change-color {
+  color: rgb(214, 159, 186);
+}
+.btn:hover {
+  transform: scale(1.05);
+}
+.content.change-color {
+  background-color: rgb(214, 159, 186);
+}
+.description {
+  color: white;
+  font-weight: 500;
+}
+
+@media (max-width: 480px) {
+  .main-section {
+    padding: 1rem;
+  }
+  .content {
+    max-width: 16rem;
+  }
+  .btn {
+    padding: 0.5rem 1.5rem;
+    font-size: 0.75rem;
+  }
+  .card-body p {
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 320px) {
+  .content {
+    max-width: 13rem;
+  }
+  .card-header {
+    padding: 0.5rem;
+  }
+  .card-header .title {
+    font-size: 1rem;
+  }
+  .btn {
+    padding: 0.5rem 1rem;
+    font-size: 0.7rem;
+  }
+}
